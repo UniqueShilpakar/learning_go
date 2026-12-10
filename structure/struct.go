@@ -190,7 +190,7 @@ package main
 
  //eg
 
- package main
+ /*package main
  import "fmt"
 
  type Customer struct{
@@ -230,4 +230,4 @@ package main
 	fmt.Println("quantity:",Order1.Quantity)
 
 
- }
+ }*/
