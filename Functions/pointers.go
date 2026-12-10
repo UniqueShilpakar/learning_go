@@ -54,3 +54,28 @@ func main () {
 	fmt.Println(orderStatus)
 }
 output completed*/
+
+//part 2 of go pointer nil pointers and pointer safety
+
+//nil pointer vanekoo yesto pointer ho jasle chai nil value vayeko memory
+//any memory location point gardaina  
+
+//for eg
+// package main
+// import "fmt"
+// func main() {
+// 	var p *int
+// 	fmt.Println(p)
+// }
+
+//to  check nil pointer
+package main
+	import  "fmt"
+	func main(){
+		var p *int
+		if p != nil{
+			fmt.Println(*p)
+		}else{
+			fmt.Println("pointer is null")
+		}
+	}
