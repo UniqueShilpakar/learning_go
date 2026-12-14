@@ -143,11 +143,113 @@ order failed  maximum order quantity is 10
 
 
 //q5: payment validation
-package main
+/*package main
 import (
 	"errors"
 	"fmt"
 )
 func processPayment(amount int, balance int) error{
-	
+	if amount <= 0{
+		return errors.New("invalid oayment amount")
+	}else if amount > balance {
+		return errors.New("insufficient balance")
+	}
+	return nil
 }
+func main() {
+	err := processPayment(1200, 100)
+	if err != nil{
+		fmt.Println("payment failed", err)
+	}
+}*/
+
+
+
+// package main
+// import(
+// 	"errors"
+// 	"fmt"
+// )
+// func processPayment(amount int, balance int) error{
+// 	if amount
+// }
+
+
+//multiple return values and calculating a resturant bill
+
+// it is the combinations of functions, conditions, calculations and errors
+
+/* package main
+import (
+	"errors"
+	"fmt"
+)
+func calculateBill(price int, quantity int )(int, error){
+	if price <= 0 {
+		return 0, errors.New("invalid price")
+	} else if quantity <=0 {
+		return 0, errors.New("invalid quantity")
+	} 
+	return price*quantity, nil
+}
+func main() {
+	total, err := calculateBill(200, 5)
+	if err != nil{
+		fmt.Println("bill calculation failed", err)
+	}
+	fmt.Println("total bill", total)
+} */
+//PS C:\golang\error_handler> go run .\errorhandeling.go
+//total bill 1000
+
+
+
+// q7: inventory management(go error handeling)
+
+/*package main
+import(
+	"errors"
+	"fmt"
+)
+func updateStock(currentStock int, orderQuantity int)(int, error){
+	if orderQuantity <= 0{
+		return 0, errors.New("invalid quantity")
+	}else if orderQuantity > currentStock{
+		return 0, errors.New("not enough stock")
+	}
+	return currentStock - orderQuantity, nil
+}
+func main() {
+	remaining, err := updateStock(20, 25)
+	if err != nil {
+		fmt.Println("stock update failed", err)
+	}
+	fmt.Println("remaining stock: ", remaining)
+}
+	*/
+
+
+//q8: payment processing practical backend 
+/*package main
+import (
+	"errors"
+	"fmt"
+) 
+func processPayment(amount int, balance int) error {
+	if amount <= 0 {
+		return errors.New("invalid payment method")
+	}else if amount > balance {
+		return errors.New("insufficient balance")
+	} 
+	return nil
+}
+func main(){
+	 err := processPayment(1500, 1000)
+	if err != nil {
+		fmt.Println("payment failed: ",err)
+		return
+	}
+	fmt.Println("payment succesfull")
+}*/
+
+//q9: error wrapping go(backend development)
