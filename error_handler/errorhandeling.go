@@ -253,3 +253,25 @@ func main(){
 }*/
 
 //q9: error wrapping go(backend development)
+package main
+import (
+	"errors"
+	"fmt"
+)
+ var ErrInsufficientBalance = errors.New("insufficinet balance")
+func withdraw(amount int, balance int) error {
+	if amount <= 0 {
+		return errors.New("invalid withdrawal amount")
+	}else if amount>balance{
+		return fmt.Errorf("withdrawal failed: %w", ErrInsufficientBalance)
+	}
+	return nil
+}
+func main () {
+	err := withdraw(1500,1800)
+	if err != nil {
+		fmt.Println("amount insufficient", err)
+		return
+	}
+	fmt.Println("success")
+}
