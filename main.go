@@ -1,7 +1,11 @@
 package main
 
-import"fmt"
+import (
+	//"fmt"
+	"fmt"
+	"golang-learning/customer"
+)
 func main(){
-	fmt.Println("hello uniq")
-	fmt.Println("welcome to go")
+	man := customer.NewCustomer("UNIIQUE", 24)
+	fmt.Println(man)
 }
